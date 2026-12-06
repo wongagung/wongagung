@@ -134,17 +134,17 @@ const wongagung = {
 ### 🌐 Yuk Kenalan!
 
 <p align="center">
-  <!-- Ganti link di bawah ini dengan akun sosmed/kontak kamu -->
+  
   <a href="https://github.com/wongagung">
     <img src="https://img.shields.io/badge/GitHub-wongagung-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:emailkamu@example.com">
-    <img src="https://img.shields.io/badge/Email-Hubungi_Gue-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Hubungi_Gua-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/usernamekamu">
+  <a href="https://linkedin.com/in/rama-satria-wibawa">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/usernamekamu">
+  <a href="https://instagram.com/just_amor_fati">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
