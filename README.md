@@ -6,7 +6,7 @@
 <!-- Typing SVG Animasi -->
 <p align="center">
   <a href="https://github.com/wongagung">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=680&height=45&lines=Full-Stack+Web+Developer+%F0%9F%9A%80;Ngoding+JS%2FTS%2C+React%2C+Next.js+%26+Node.js+%E2%9A%A1;Suka+bikin+web+app+%26+tools+yang+bikin+kerjaan+otomatis+%F0%9F%9B%A0%EF%B8%8F;Ngopi+dulu%2C+debug+belakangan+%E2%98%95" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=45&lines=Full-Stack+Web+Developer+%F0%9F%9A%80;Ngoding+JS%2FTS%2C+React%2C+Next.js+%26+Node.js+%E2%9A%A1;Suka+bikin+web+app+%26+tools+otomasi+%F0%9F%9B%A0%EF%B8%8F;Ngopi+dulu%2C+debug+belakangan+%E2%98%95" alt="Typing SVG" />
   </a>
 </p>
 
