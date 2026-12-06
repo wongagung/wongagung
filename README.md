@@ -1,0 +1,155 @@
+<!-- Banner Header Animasi -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:F59E0B&height=210&section=header&text=Halo,%20Gue%20Agung!&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Code%20Enthusiast&descAlignY=62&descSize=18" width="100%" alt="Header Banner" />
+</p>
+
+<!-- Typing SVG Animasi -->
+<p align="center">
+  <a href="https://github.com/wongagung">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=680&height=45&lines=Full-Stack+Web+Developer+%F0%9F%9A%80;Ngoding+JS%2FTS%2C+React%2C+Next.js+%26+Node.js+%E2%9A%A1;Suka+bikin+web+app+%26+tools+yang+bikin+kerjaan+otomatis+%F0%9F%9B%A0%EF%B8%8F;Ngopi+dulu%2C+debug+belakangan+%E2%98%95" alt="Typing SVG" />
+  </a>
+</p>
+
+<!-- Badges Ringkasan -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=wongagung&label=Profile%20Views&color=1E3A8A&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/wongagung?tab=followers">
+    <img src="https://img.shields.io/github/followers/wongagung?label=Followers&style=for-the-badge&color=F59E0B&labelColor=0D1117" alt="GitHub Followers" />
+  </a>
+  <a href="https://github.com/wongagung?tab=repositories">
+    <img src="https://img.shields.io/github/stars/wongagung?affiliations=OWNER&style=for-the-badge&color=38BDF8&labelColor=0D1117" alt="GitHub Stars" />
+  </a>
+</p>
+
+---
+
+### 👨‍💻 Tentang Gue
+
+```ts
+const wongagung = {
+  nama: "Agung",
+  role: "Full-Stack Web Developer",
+  lokasi: "Indonesia 🇮🇩",
+  bahasa: ["JavaScript", "TypeScript", "HTML/CSS", "SQL"],
+  fokusSaatIni: [
+    "Bikin web app yang kenceng & rapi ⚡",
+    "Eksplorasi React, Next.js & Node.js ecosystem",
+    "Bikin tools & otomasi biar hidup lebih santai 🛠️",
+  ],
+  prinsip: "Kalau bisa diotomasi, ngapain dikerjain manual?",
+  status: "Terbuka buat kolaborasi & project seru 🚀",
+};
+```
+
+- 🔭 Lagi aktif ngembangin berbagai web app & tools full-stack di GitHub.
+- 🌱 Terus ngulik arsitektur modern di **TypeScript, Next.js, Node.js**, dan optimasi performa web.
+- 🤝 Seneng banget kalau diajak kolaborasi di project open-source atau bikin produk bareng.
+- 💬 Tanyain aja seputar **Web Development, JavaScript/TypeScript, atau ngulik tools**.
+
+---
+
+### 🛠️ Tech Stack & Senjata Andalan
+
+<div align="center">
+
+**Frontend**
+<br />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,vite&theme=dark" alt="Frontend Stack" />
+
+<br /><br />
+
+**Backend & Database**
+<br />
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mysql,mongodb,redis,firebase&theme=dark" alt="Backend Stack" />
+
+<br /><br />
+
+**Tools & DevOps**
+<br />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman,figma,vercel&theme=dark" alt="Tools Stack" />
+
+</div>
+
+> *Catatan: Kamu bisa tambah/hapus ikon di URL `skillicons.dev` di atas sesuai stack yang beneran kamu pakai.*
+
+---
+
+### 🔥 Project Pilihan
+
+<div align="center">
+
+| Project | Deskripsi | Tech |
+| :--- | :--- | :---: |
+| 🌐 [**host**](https://github.com/wongagung/host) | JS Host & web utility project | `CSS` `JS` |
+| 📺 [**iptvku**](https://github.com/wongagung/iptvku) | Project IPTV custom & playlist manager | `Web` |
+| 🔐 **AuthVault** *(Private)* | Sistem autentikasi & manajemen keamanan | `JavaScript` |
+
+</div>
+
+---
+
+### 📊 Statistik GitHub
+
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=wongagung&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=C9D1D9&count_private=true" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wongagung&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=wongagung&theme=tokyonight&hide_border=true&background=0D1117&ring=F59E0B&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=8B949E" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<!-- Grafik Aktivitas Kontribusi -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wongagung&bg_color=0D1117&color=38BDF8&line=F59E0B&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+<br />
+
+<!-- GitHub Trophies -->
+<div align="center">
+  <a href="https://github.com/wongagung">
+    <img src="https://github-profile-trophy.vercel.app/?username=wongagung&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
+  </a>
+</div>
+
+---
+
+### 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wongagung/wongagung/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wongagung/wongagung/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/wongagung/wongagung/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+---
+
+### 🌐 Yuk Kenalan!
+
+<p align="center">
+  <!-- Ganti link di bawah ini dengan akun sosmed/kontak kamu -->
+  <a href="https://github.com/wongagung">
+    <img src="https://img.shields.io/badge/GitHub-wongagung-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:emailkamu@example.com">
+    <img src="https://img.shields.io/badge/Email-Hubungi_Gue-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/usernamekamu">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/usernamekamu">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
+
+<!-- Footer Animasi -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:1E3A8A,100:0D1117&height=110&section=footer" width="100%" alt="Footer Banner" />
+</p>
