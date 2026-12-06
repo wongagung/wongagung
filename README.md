@@ -27,7 +27,7 @@
 
 ```ts
 const wongagung = {
-  nama: "Agung",
+  nama: "Rama",
   role: "Full-Stack Web Developer",
   lokasi: "Indonesia 🇮🇩",
   bahasa: ["JavaScript", "TypeScript", "HTML/CSS", "SQL"],
