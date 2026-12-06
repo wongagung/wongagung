@@ -1,17 +1,18 @@
 <!-- Banner Header Animasi -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:F59E0B&height=210&section=header&text=Halo,%20Gua%20Rama!&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Code%20Enthusiast&descAlignY=62&descSize=18" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:F59E0B&height=210&section=header&text=Halo,%20Gua%20Rama!&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Vibe%20Coder%20%E2%80%A2%20AI-Assisted%20Builder%20%E2%80%A2%20Ship%20Fast&descAlignY=62&descSize=18" width="100%" alt="Header Banner" />
 </p>
 
 <!-- Typing SVG Animasi -->
 <p align="center">
   <a href="https://github.com/wongagung">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=45&lines=Full-Stack+Web+Developer+%F0%9F%9A%80;Ngoding+JS%2FTS%2C+React%2C+Next.js+%26+Node.js+%E2%9A%A1;Suka+bikin+web+app+%26+tools+otomasi+%F0%9F%9B%A0%EF%B8%8F;Ngopi+dulu%2C+debug+belakangan+%E2%98%95" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=45&lines=Vibe+Coder+%E2%9A%A1+Ide+%E2%86%92+Prompt+%E2%86%92+Ship!;Bikin+web+app+%26+otomasi+bareng+AI+%F0%9F%A4%96;Fokus+di+produk+%26+eksekusi+sat-set+%F0%9F%9A%80;Ngopi+dulu%2C+prompt+belakangan+%E2%98%95" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- Badges Ringkasan -->
 <p align="center">
+  <img src="https://img.shields.io/badge/Mode-Vibe_Coder-F59E0B?style=for-the-badge&labelColor=0D1117" alt="Vibe Coder" />
   <img src="https://komarev.com/ghpvc/?username=wongagung&label=Profile%20Views&color=1E3A8A&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/wongagung?tab=followers">
     <img src="https://img.shields.io/github/followers/wongagung?label=Followers&style=for-the-badge&color=F59E0B&labelColor=0D1117" alt="GitHub Followers" />
@@ -28,23 +29,24 @@
 ```ts
 const wongagung = {
   nama: "Rama",
-  role: "Full-Stack Web Developer",
+  role: "Vibe Coder & Full-Stack Builder ⚡",
   lokasi: "Indonesia 🇮🇩",
-  bahasa: ["JavaScript", "TypeScript", "HTML/CSS", "SQL"],
+  gayaNgoding: "Ide → Prompt → Build → Ship 🚀",
+  stackFavorit: ["JavaScript", "TypeScript", "React / Next.js", "Node.js"],
   fokusSaatIni: [
-    "Bikin web app yang kenceng & rapi ⚡",
-    "Eksplorasi React, Next.js & Node.js ecosystem",
-    "Bikin tools & otomasi biar hidup lebih santai 🛠️",
+    "Ubah ide liar jadi web app beneran bareng AI 🤖",
+    "Bikin tools & otomasi biar kerjaan makin sat-set 🛠️",
+    "Eksperimen AI coding workflow & produk digital ✨",
   ],
-  prinsip: "Kalau bisa diotomasi, ngapain dikerjain manual?",
-  status: "Terbuka buat kolaborasi & project seru 🚀",
+  prinsip: "Yang penting jalan, kepake, dan cepat rilis!",
+  status: "Terbuka buat kolaborasi & project seru 🤝",
 };
 ```
 
-- 🔭 Lagi aktif ngembangin berbagai web app & tools full-stack di GitHub.
-- 🌱 Terus ngulik arsitektur modern di **TypeScript, Next.js, Node.js**, dan optimasi performa web.
-- 🤝 Seneng banget kalau diajak kolaborasi di project open-source atau bikin produk bareng.
-- 💬 Tanyain aja seputar **Web Development, JavaScript/TypeScript, atau ngulik tools**.
+- ⚡ **Vibe Coder** — fokus di ide, alur produk, dan eksekusi cepat bareng AI sebagai co-pilot.
+- 🛠️ Suka bikin web app, dashboard, dan tools otomasi yang langsung kepake di dunia nyata.
+- 🧪 Hobi ngulik ekosistem web modern (**React, Next.js, Node.js**) dan berbagai workflow AI coding.
+- 💬 Yuk ngobrol atau kolaborasi soal **Vibe Coding, AI tools, otomasi, atau bikin produk bareng**!
 
 ---
 
