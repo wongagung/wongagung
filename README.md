@@ -91,8 +91,8 @@ const wongagung = {
 ### 📊 Statistik GitHub
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=wongagung&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=C9D1D9&count_private=true" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wongagung&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats-fast.vercel.app/api?username=wongagung&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=C9D1D9&count_private=true" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=wongagung&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
 </div>
 
 <br />
@@ -103,18 +103,16 @@ const wongagung = {
 
 <br />
 
-<!-- Grafik Aktivitas Kontribusi -->
+<!-- Ringkasan Profil & Grafik Kontribusi -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wongagung&bg_color=0D1117&color=38BDF8&line=F59E0B&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true" width="100%" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wongagung&theme=tokyonight" width="100%" alt="Profile Details & Activity Graph" />
 </div>
 
 <br />
 
-<!-- GitHub Trophies -->
 <div align="center">
-  <a href="https://github.com/wongagung">
-    <img src="https://github-profile-trophy.vercel.app/?username=wongagung&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
-  </a>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wongagung&theme=tokyonight" alt="Repos per Language" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wongagung&theme=tokyonight&utcOffset=7" alt="Productive Time (WIB)" />
 </div>
 
 ---
